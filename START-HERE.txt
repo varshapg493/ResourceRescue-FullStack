@@ -1,0 +1,15 @@
+RESOURCE RESCUE - START HERE
+
+1. Extract this ZIP.
+2. Create a file named .env by copying .env.example.
+3. Paste your MongoDB Atlas connection string into MONGODB_URI.
+4. Set a private JWT_SECRET.
+5. Open a terminal in this folder and run:
+   npm install
+   npm run build
+   npm start
+6. Open http://localhost:5000
+
+The chatbot is kept as the existing predefined-response assistant.
+Never upload .env to GitHub or share its secret values.
+Read README.md for Atlas, Compass and Render instructions.
