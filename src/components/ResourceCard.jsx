@@ -7,7 +7,7 @@ const RESOURCE_IMAGES = {
   clothing: "https://images.unsplash.com/photo-1489987707025-afc232f7ea0f?w=700",
   jeans: "https://images.unsplash.com/photo-1542272604-787c3835535d?w=700",
   books: "https://images.unsplash.com/photo-1507842217343-583bb7270b66?w=700",
-  furniture: "https://images.unsplash.com/photo-155家具",
+  furniture: "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=700",
   electronics: "https://images.unsplash.com/photo-1498049794561-7780e7231661?w=700",
   fallback: "https://images.unsplash.com/photo-1497366754035-f200968a6e72?w=700"
 };
@@ -39,7 +39,7 @@ function getResourceImage(resource) {
     return RESOURCE_IMAGES.vegetables;
   }
 
-  // Fall back to the existing four categories in the Add Resource form.
+  // Fall back to the four categories already offered by the Add Resource form.
   switch (resource.category) {
     case "Food & Agriculture":
       return RESOURCE_IMAGES.vegetables;
